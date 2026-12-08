@@ -4,6 +4,11 @@ Coverage of me and my stuff. Might be useful for when I die and someone needs to
 
 ## 2025
 
+Articles
+
+ - in interest.co.nz
+   - [Tim McNamara has an Olympic Village of Science proposal for Callaghan Innovation's Gracefield campus](https://www.interest.co.nz/technology/131848/tim-mcnamara-has-olympic-village-science-proposal-callaghan-innovations)
+
 Contributions
 
 - Wrote the initial beta of the Unsafe Rust sub-course within Google's Comprehensive Rust material
