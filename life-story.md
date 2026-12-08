@@ -4,6 +4,10 @@ Coverage of me and my stuff. Might be useful for when I die and someone needs to
 
 ## 2025
 
+Contributions
+
+- Wrote the initial beta of the Unsafe Rust sub-course within Google's Comprehensive Rust material
+
 Major career milestones
 
 - [RustASIA 2025](https://rustasiaconf.com) keynote speaker
