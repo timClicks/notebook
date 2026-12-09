@@ -115,6 +115,10 @@ Other stuff
 
 ## 2022
 
+The Ministry of Education used my mānuka photo from iNaturalist in Sophie Fern’s [_Tree Facts_](https://esolonline.tki.org.nz/content/download/43449/485072/file/JJ64%2BTree%2BFacts.pdf#page=4), _Junior Journal_ 64 (2022), p. 10. The publication credits the photo under CC BY 4.0.
+
+Travis Long [reviewed _Rust in Action_ on Data@Mozilla](https://blog.mozilla.org/data/2022/06/29/this-week-in-glean-reviewing-a-book-rust-in-action/) on 29 June.
+
 Talks
 
 - Swiss Cloud Native Day https://www.youtube.com/watch?v=m87YztCwnvg
@@ -307,7 +311,7 @@ See its chapter ["Proactive release and publication", footnote 578](http://r125.
 
 ## 2011
 
-Subject of the research article "[‘Because we are in an emergency situation, we are unable to meet with you’: A crisis of a crisis commons during the 2011 Christchurch Earthquake](https://webcache.googleusercontent.com/search?q=cache:2NToTi5eUTEJ:https://medianz.otago.ac.nz/medianz/article/download/113/158+&cd=5&hl=en&ct=clnk&gl=nz)" (doi:10.11157/medianz-vol15iss2id113).
+Subject of the research article "[‘Because we are in an emergency situation, we are unable to meet with you’: A crisis of a crisis commons during the 2011 Christchurch Earthquake](https://www.academia.edu/52581757/_Because_we_are_in_an_emergency_situation_we_are_unable_to_meet_with_you_Negotiating_civic_and_government_playing_spaces_during_the_2011_Christchurch_Earthquake)" (doi:10.11157/medianz-vol15iss2id113).
 
 [Facilitated a session](https://2011.nethui.org.nz/session-outlines/innovation-and-emerging-issues-thursday#emergency-response) at NetHui 2011 (invited presenter).
 
@@ -342,7 +346,7 @@ Received the [Laurie Cameon Scholarship](https://www.wgtn.ac.nz/sog/about/public
 
 ## 2009
 
-Co-authored the _Open Data Handbook_, Open Knowledge Foundation.
+Co-authored the _Open Data Handbook_, Open Knowledge Foundation ([contributing authors](https://opendatahandbook.org/credits/)).
 
 
 ## 2007
