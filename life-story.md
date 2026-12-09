@@ -172,6 +172,8 @@ Mentioned by [Gerhard Lazu in a interview on ShipIt](https://changelog.com/shipi
 
 Contributor to the Rustacean Station podcast
 
+- [This Week in Rust #446](https://rustacean-station.org/episode/twir-446/), co-host, audio editing and show notes
+- [This Week in Rust #445](https://rustacean-station.org/episode/twir-445/), co-host and show notes
 - https://rustacean-station.org/episode/071-twir-442/
 - https://rustacean-station.org/episode/069-twir-441/
 
@@ -237,7 +239,7 @@ Talks
 Interviews
 
 - [Building with Rust](https://anchor.fm/building-with-rust/episodes/Tim-McNamara-on-Rust-in-Action-eugoal)
-- [Software Engineering Radio](#todo)
+- [SE Radio 490: Tim McNamara on Rust 2021 Edition](https://se-radio.net/2021/12/episode-490-tim-mcnamara-on-rust-2021-edition/), Software Engineering Radio (15 Dec 2021)
 - [Always Bet on Rust](https://blog.abor.dev/p/timclicks), "Routes to Discovering Rust"
 - [Manning liveVideo](https://livevideo.manning.com/course/545), "Pros and Cons of Python vs Rust" Apr 2021
 
