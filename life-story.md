@@ -2,12 +2,31 @@
 
 Coverage of me and my stuff. Might be useful for when I die and someone needs to find my Internet breadcrumbs.
 
+## 2026
+
+Re-uses of openly licenced content
+
+- One of my CC-BY iNaturalist photos of mānuka (_Leptospermum scoparium_), [photo 30466938](https://www.inaturalist.org/photos/30466938), is on the New Zealand Curriculum online site (Tāhūrangi), on the [Tree Facts](https://newzealandcurriculum.tahurangi.education.govt.nz/tree-facts/5637162596.p) page (Junior Journal 64, Level 2, 2022). See [my post about it](https://teapawt.org/timClicks/status/2128569274906390623), 3 Dec 2026.
+
 ## 2025
 
 Articles
 
  - in interest.co.nz
    - [Tim McNamara has an Olympic Village of Science proposal for Callaghan Innovation's Gracefield campus](https://www.interest.co.nz/technology/131848/tim-mcnamara-has-olympic-village-science-proposal-callaghan-innovations)
+ - quoted in The New Stack
+   - [Rust Gets Its Missing Piece: Official Spec Finally Arrives](https://thenewstack.io/rust-gets-its-missing-piece-official-spec-finally-arrives/) (28 Mar 2025)
+
+Podcast Interviews (as guest)
+
+- [Tim McNamara - RustForge 2025 and much more](https://zeno.fm/podcast/the-rust-workshop-podcast/episodes/tim-mcnamara-rustforge-2025-and-much-more/), The Rust Workshop Podcast (11 Jun 2025)
+
+Podcast Interviews (as interviewer)
+
+- [David Lattimore – Faster Linker, Faster Builds](https://timclicks.dev/podcast/david-lattimore-faster-linker-faster-builds)
+- [Guillaume Gomez – Rustdoc as a case study of developer tooling](https://timclicks.dev/podcast/guillaume-gomez-rustdoc)
+- [David Sankel – Rust and C++ Interop](https://timclicks.dev/podcast/david-sankel-rust-and-cpp-interop)
+- [Rahul Kumar: Why verify Rust's standard library?](https://timclicks.dev/podcast/rahul-kumar-why-verify-rusts-stdlib)
 
 Contributions
 
@@ -35,6 +54,8 @@ Podcast Interviews (as guest)
 > We talked about object ownership and object lifetimes and just all these interesting things that Rust has and why is this language loved by so many and why it's continuing to grow.
 >
 > He also gets into what it's like being an independent educator, creator, and some of the difficulties with that, how to get started, and how he deals with doubt.
+
+[SE Radio 644: Tim McNamara on Error Handling in Rust](https://se-radio.net/2024/11/se-radio-644-tim-mcnamara-on-error-handling-in-rust/), Software Engineering Radio (27 Nov 2024)
   
 
 Podcast Interviews (as interviewer)
@@ -42,12 +63,21 @@ Podcast Interviews (as interviewer)
 - [Rob Ede](https://timclicks.dev/podcast/rob-ede/)
 - [Charlie Marsh](https://timclicks.dev/podcast/supercharging-python-tooling-an-interview-with-charlie-marsh/)
 - [Zeeshan Ali Khan](https://timclicks.dev/podcast/systems-software-for-linux-with-rust-interview-with-zeeshan-ali-khan/)
+- [Learn Rust, train doctors – Interview with Caroline Morton](https://timclicks.dev/podcast/learn-rust-train-doctors-interview-with-caroline-morton)
+- [Hazel Weakly: Creating tech tools for humans](https://timclicks.dev/podcast/creating-tech-tools-for-humans-interview-with-hazel-weakly)
+- [Building Rust: an interview with Nell Shamrell-Harrington](https://timclicks.dev/podcast/nell-shamrell-harrington)
+- [Reliable software: An interview with Jon Gjengset](https://timclicks.dev/podcast/reliable-software-an-interview-with-jon-gjengset)
 
 Asked for [comment by the New Stack on DARPA's TRACTOR programme](https://thenewstack.io/can-darpas-tractor-pull-c-to-rust-for-memory-safe-overhaul/).
 
 > “It is a formidable task, and that’s precisely why an agency like DARPA should support it,” Tim McNamara, founder of Accelerant and author of “Rust in Action,” told The New Stack.
 >
 > However, “I’m quite skeptical that the stated aims in the abstract are even possible. How can one preserve the semantics of the original code without preserving its bugs?” he asked. “Still, the worst case is that the software industry gains more information about how to translate old code into memory-safe alternatives. The best case is that we gain a tool that can protect critical infrastructure against digital sabotage.”
+
+Also quoted in The New Stack
+
+- [Feds: Critical Software Must Drop C/C++ by 2026 or Face Risk](https://thenewstack.io/feds-critical-software-must-drop-c-c-by-2026-or-face-risk/) (31 Oct 2024)
+- [Language Wars 2024: Python Leads, Java Maintains, Rust Rises](https://thenewstack.io/language-wars-2024-python-leads-java-maintains-rust-rises/) (28 Dec 2024)
 
 Mentions
 
@@ -100,6 +130,7 @@ Interviews
 - Syntax "Supper Club × Rust In Action with Tim McNamara" https://syntax.fm/show/571/supper-club-rust-in-action-with-tim-mcnamara
 - ShipIt "Rust efficiencies at AWS scale" https://changelog.com/shipit/89
 - AWS Developers Podcast "Decoding the future of safe and efficient programming with Tim McNamara" https://open.spotify.com/episode/5AsvddooY9a04gKviOC7cB
+- GOTO Book Club "Rust in Action" with Richard Feldman https://gotopia.tech/episodes/225/rust-in-action (March 2023)
 
 Talks
 
@@ -111,6 +142,7 @@ Talks
 Other stuff
 
 - Became a Rust Foundation fellow
+  - [Announcing the Rust Foundation’s 2023 Fellows](https://rustfoundation.org/media/announcing-the-rust-foundations-2023-fellows/) (10 Aug 2023)
 - Became the Rust Foundation's content person for its education program https://foundation.rust-lang.org/static/minutes/2023-09-12-minutes.pdf 
 
 ## 2022
@@ -220,6 +252,8 @@ Published on the Ubuntu blog
 
 Organised a [bioblitz for work](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiuy-zb4YX4AhVaTWwGHeZMCP44FBAWegQIBxAB&url=https%3A%2F%2Fwww.dragonfly.co.nz%2Fnews%2F2020-12-14-bioblitz.html&usg=AOvVaw12QzSmA2TEnHGqLXwvwDtr).
 
+Dragonfly Data Science [welcomed me back](https://www.dragonfly.co.nz/news/2020-09-04-tim-welcome), "A big welcome back to Tim" (4 Sep 2020).
+
 Talks
 
 - "Rust is easier to learn than you think" live@manning Rust Conference, Sep 2020
@@ -288,6 +322,8 @@ Published by RNZ
 
 Became New Zealand's first Software Carpentry instructor. Later invited to teach across New Zealand and to a few Australian universities.
 
+Listed as an instructor for the Software Carpentry [boot camp at eResearch New Zealand 2013](https://swcarpentry.github.io/2013-07-01-christchurch/) (University of Canterbury, 1-4 July 2013). Thanked in The Carpentries' [eResearch New Zealand 2013 Bootcamp Roundup](https://www.carpentries.org/blog/2013/07/nz-roundup/).
+
 Mentioned in the Big Idea
 
 - [Beginners Guide to Data Mashups](https://www.thebigidea.nz/grow/development-resources/127803-beginners-guide-to-data-mashups)
@@ -335,6 +371,18 @@ Mentioned by iStart
 
 Mentioned in Manaaki Whenua Landcare Research's report [Christchurch Earthquake Activity Inventory](https://www.landcareresearch.co.nz/uploads/public/researchpubs/ChristchurchEarthquakeActivityInventory.pdf) (p9).
 
+Mentioned by Scoop
+
+- [‘Smart’ website links people with what they need after quake](https://www.scoop.co.nz/stories/SC1102/S00077/smart-website-links-people-with-what-they-need-after-quake.htm) (February 2011)
+
+Mentioned by Ushahidi
+
+- [Launching Eq.org.nz for the New Zealand Earthquake](https://www.ushahidi.com/about/blog/launching-eq-org-nz-for-the-new-zealand-earthquake)
+
+Quoted and cited in the Open Data's Impact (GovLab) case study [Open Data's Use after Christchurch Earthquakes](https://odimpact.org/files/case-studies-new-zealand.pdf) (January 2016), which also cites my eq.org.nz TechBlog post.
+
+Profiled by ScraperWiki in [Meet the User – Tim McNamara](https://scraperwiki.com/2011/05/meet-the-user-tim-mcnamara/) (27 May 2011).
+
 Was the conference director for Kiwi PyCon 2011.
 
 ## 2010
@@ -360,3 +408,4 @@ Photos
 
 - https://www.forestandbird.org.nz/events/bumblebee-foraging-behaviour 
 - https://www.nzmca.org.nz/trails/waitomo-walkway
+- https://newzealandcurriculum.tahurangi.education.govt.nz/tree-facts/5637162596.p (mānuka photo, CC-BY, from [iNaturalist](https://www.inaturalist.org/photos/30466938))
