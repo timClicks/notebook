@@ -320,6 +320,8 @@ Published by RNZ
 
 ## 2013
 
+Quoted on volunteer crisis mapping and how it changed who could take part in disaster response in the UN Office for the Coordination of Humanitarian Affairs report [*Humanitarianism in the Network Age*](https://digitallibrary.un.org/record/785290) (2013, [p. 16](https://digitallibrary.un.org/nanna/record/785290/files/2012Humanitarian.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=20)).
+
 Became New Zealand's first Software Carpentry instructor. Later invited to teach across New Zealand and to a few Australian universities.
 
 Listed as an instructor for the Software Carpentry [boot camp at eResearch New Zealand 2013](https://swcarpentry.github.io/2013-07-01-christchurch/) (University of Canterbury, 1-4 July 2013). Thanked in The Carpentries' [eResearch New Zealand 2013 Bootcamp Roundup](https://www.carpentries.org/blog/2013/07/nz-roundup/).
