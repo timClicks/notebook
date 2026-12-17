@@ -296,6 +296,10 @@ Mentioned by Stuff for the [Wellington Gold Awards](https://www.google.com/url?s
 
 Got a scoop to NZ Herald. Was [credited for a photo](https://www.nzherald.co.nz/nz/wellingtons-iconic-ferns-sculpture-seen-dumped-at-waste-yard/C777NXS6B72RHD3E2HVMD3UXLA/).
 
+## 2016
+
+[NZ Transport Agency research report 593](https://www.nzta.govt.nz/assets/resources/research/reports/593/593-Crowdsourced-information-and-technology.pdf#page=20) cites my 2011 Techblog account and discusses the volunteer Christchurch Recovery Map as a crowdsourcing example.
+
 ## 2015
 
 A tweet of mine went viral and was picked up by [Verge](https://www.theverge.com/2015/7/17/8985699/stanford-neural-networks-image-recognition-google-study/) and [ZME Science](https://www.zmescience.com/research/technology/neural-network-image-describe-042423/)
@@ -310,6 +314,8 @@ A [hackathon app that I contributed to](https://naturehack.confetti.events/) mad
 - [Bright ideas brimming at hackathon](https://www.scoop.co.nz/stories/SC1511/S00081/bright-ideas-brimming-at-hackathon.htm)
 
 ## 2014
+
+Interviewed about the Christchurch Recovery Map for BBC Radio 4’s [_The Digital Human_: “Maps”](https://www.bbc.co.uk/programmes/b04nrmgs) (Series 6; [my note about the interview](https://tim.mcnamara.nz/post/673212536421810176/bbc-radio-4-the-digital-human-series-6-maps)).
 
 Became part of the [NZCommons editorial board](https://www.tohatoha.org.nz/2014/11/announcing-the-editorial-board-for-nzcommons/).
 
@@ -343,13 +349,15 @@ Mentioned on Sciblogs
 - [New Zealand high performance computing on the road](https://sciblogs.co.nz/code-for-life/2012/09/03/new-zealand-high-performance-computing-on-the-road/)
 
 Cited by the New Zealand Law Commission's review of the official information legislation.
-See its chapter ["Proactive release and publication", footnote 578](http://r125.publications.lawcom.govt.nz/chapter+12%3a+proactive+release+and+publication/chapter+12%3A+the+trend+towards+proactive+release+and+open+data).
+See its [“Proactive release and publication” chapter, footnote 578](https://www.lawcom.govt.nz/assets/Publications/Reports/NZLC-R125.pdf#page=296), which cites my NetHui write-up.
 
 ## 2011
 
 Subject of the research article "[‘Because we are in an emergency situation, we are unable to meet with you’: A crisis of a crisis commons during the 2011 Christchurch Earthquake](https://www.academia.edu/52581757/_Because_we_are_in_an_emergency_situation_we_are_unable_to_meet_with_you_Negotiating_civic_and_government_playing_spaces_during_the_2011_Christchurch_Earthquake)" (doi:10.11157/medianz-vol15iss2id113).
 
 [Facilitated a session](https://2011.nethui.org.nz/session-outlines/innovation-and-emerging-issues-thursday#emergency-response) at NetHui 2011 (invited presenter).
+
+Listed in the [GOVIS 2011 programme](https://www.govis.org.nz/site_files/21413/upload_files/GovisProgramme%282011%29.pdf?dl=1#page=2) to present “The Christchurch Recovery Map” at Te Papa, Wellington, on 21 June.
 
 Mentioned by the ITP Techblog 
 
