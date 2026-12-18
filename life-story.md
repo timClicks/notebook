@@ -324,6 +324,8 @@ Became New Zealand's first Software Carpentry instructor. Later invited to teach
 
 Listed as an instructor for the Software Carpentry [boot camp at eResearch New Zealand 2013](https://swcarpentry.github.io/2013-07-01-christchurch/) (University of Canterbury, 1-4 July 2013). Thanked in The Carpentries' [eResearch New Zealand 2013 Bootcamp Roundup](https://www.carpentries.org/blog/2013/07/nz-roundup/).
 
+Listed as one of four supervisors, representing NeSI, for Shubham Sharma’s 2012–13 Summer of eResearch project on migrating the New Zealand Social Science Data Service from NESSTAR to Dataverse. See the [University of Auckland COMPASS project listing](https://www.compass.auckland.ac.nz/our-people/students/) and the [March 2013 report, title page](https://bpb-ap-se2.wpmucdn.com/blogs.auckland.ac.nz/dist/d/1057/files/2025/08/COMPASS-Summer-2012-2013-Sharma.pdf#page=1).
+
 Mentioned in the Big Idea
 
 - [Beginners Guide to Data Mashups](https://www.thebigidea.nz/grow/development-resources/127803-beginners-guide-to-data-mashups)
