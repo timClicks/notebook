@@ -147,6 +147,8 @@ Other stuff
 
 ## 2022
 
+Reviewed [_Fast k-medoids Clustering in Rust and Python_](https://joss.theoj.org/papers/10.21105/joss.04183) for the _Journal of Open Source Software_. The authors [added integration tests and documented how to run them](https://github.com/kno10/python-kmedoids/issues/4#issuecomment-1058115596) after I asked for a reproducible check across the Python/Rust boundary.
+
 The Ministry of Education used my mānuka photo from iNaturalist in Sophie Fern’s [_Tree Facts_](https://esolonline.tki.org.nz/content/download/43449/485072/file/JJ64%2BTree%2BFacts.pdf#page=4), _Junior Journal_ 64 (2022), p. 10. The publication credits the photo under CC BY 4.0.
 
 Travis Long [reviewed _Rust in Action_ on Data@Mozilla](https://blog.mozilla.org/data/2022/06/29/this-week-in-glean-reviewing-a-book-rust-in-action/) on 29 June.
@@ -288,7 +290,9 @@ Started [reviewing papers for JOSS](https://joss.theoj.org/papers/reviewed_by/@t
 
 Was Co-Chair for the Open Source Stream of the New Zealand ITx Conference.
 
-Co-wrote research paper "Gender Bias within the New Zealand Mainstream Media’s Reporting of Elite Athletes", presented at MathSport 2018.
+Co-authored [_Gender Bias and the New Zealand Media’s Reporting of Elite Athletes_](https://www.mathsportinternational.com/anziam/Mathsport%2014.pdf#page=85) with Tamsyn A. Hilder, Emma C. Campbell and Paul J. Bracewell, published in the ANZIAM MathSport 2018 proceedings.
+
+Co-authored [_Predicting Win Margins with Sentiment Analysis in International Rugby Union_](https://www.mathsportinternational.com/anziam/Mathsport%2014.pdf#page=138) with Phillip Simmonds and Paul Bracewell, published in the ANZIAM MathSport 2018 proceedings, pp. 137–142.
 
 ## 2017
 
@@ -330,7 +334,7 @@ Mentioned in the Big Idea
 
 ## 2012
 
-Wrote a chapter for _Bad Data Handbook_, published by O’Reilly Media
+Wrote [“When Databases Attack: A Guide for When to Stick to Files”](https://www.oreilly.com/library/view/bad-data-handbook/9781449324957/ch12.html) for _Bad Data Handbook_, published by O’Reilly Media.
 
 Became a member of the Humanitarian OpenStreetMap Team (HOT OSM). 
 
