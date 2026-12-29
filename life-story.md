@@ -409,3 +409,6 @@ Photos
 - https://www.forestandbird.org.nz/events/bumblebee-foraging-behaviour 
 - https://www.nzmca.org.nz/trails/waitomo-walkway
 - https://newzealandcurriculum.tahurangi.education.govt.nz/tree-facts/5637162596.p (mānuka photo, CC-BY, from [iNaturalist](https://www.inaturalist.org/photos/30466938))
+- [The Feed's camping guide](https://thefeed.co.nz/at-home/camping-meals-nz/) (6 Oct 2026; [Waiohine Gorge campsite entrance photo](https://commons.wikimedia.org/wiki/File:Waiohine_Gorge_campsite_entrance.jpg), 2019, CC BY 4.0).
+- [Sage Grow Mentor's Crop Library photo credits](https://sagegrowmentor.com/photo-credits) ([edging lobelia photo](https://commons.wikimedia.org/wiki/File:Lobelia_erinus_flower_%2818%29.jpeg), 2020, CC BY 4.0, originally from iNaturalist).
+- [Venture New Zealand's Kauri Glen Path guide](https://venturenewzealand.co.nz/place/kauri-glen-path-treetop-walk) ([kauri tree photo](https://commons.wikimedia.org/wiki/File:Kauri_Tree_at_Kauri_Glen_Reserve_01.jpg), 2013, CC BY 2.0; the guide notes that the photo predates the treetop bridge).
